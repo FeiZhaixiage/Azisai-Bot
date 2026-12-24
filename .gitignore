@@ -1,0 +1,8 @@
+node_modules/
+web/dist/
+# 含 AppSecret、密码哈希和聊天日志，不要提交
+data/
+.env*
+*.log
+*.tsbuildinfo
+.DS_Store
